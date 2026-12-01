@@ -604,7 +604,7 @@
         1: { maxRank: 420, groups: [
             { name: '组1', cols: ['3R1','3R2','3R3'],        caps: [40,40,40] },
             { name: '组2', cols: ['3R4','3R5','3R6','3R7'],  caps: [40,40,40,40] },
-            { name: '组3', cols: ['3R8','3R9','3R10'],       caps: [47,47,46] }
+            { name: '组3', cols: ['3R8','3R9','3R10'],       caps: [40,40,40] }
         ]},
         2: { maxRank: 402, groups: [
             { name: '组1', cols: ['3R1','3R2','3R3'],        caps: [41,41,41] },
@@ -621,7 +621,7 @@
         inp.max = max;
         inp.placeholder = `请输入 1 到 ${max} 之间的整数`;
         document.getElementById('disclaimerData').innerHTML = currentScheme === 1
-            ? '本系统基于模拟环境运行，沿用原设定：<strong>共 420 人，按 120/160/140 人分三组</strong>。'
+            ? '本系统基于模拟环境运行，沿用原设定：<strong>每班40人(合计400人)</strong>。'
             : '本系统基于模拟环境运行，设定为 <strong>3R1–3R3 每班 41 人，3R4–3R9 每班 40 人，3R10 共 39 人</strong>（合计 402 人）。';
     }
 
